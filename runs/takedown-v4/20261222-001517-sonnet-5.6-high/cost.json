@@ -1,0 +1,31 @@
+{
+ "plan": "Claude Max 5x",
+ "plan_usd_month": 100.0,
+ "tokens": {
+  "input": 152,
+  "cache_read": 10943196,
+  "cache_write": 214030,
+  "output": 136618,
+  "reasoning": 36981,
+  "total": 11293996
+ },
+ "measured": {
+  "weekly_pct": 0.0,
+  "five_hour_pct": 3.0,
+  "source": "Claude Code rate-limit events in the log (account-wide; usage before the first reply is missed)",
+  "month_pct": 0.0
+ },
+ "estimated": null,
+ "provider_usd": 3.37,
+ "resumes": 0,
+ "waited_min": 0.0,
+ "exit_reason": "agent_done",
+ "agent_min": 52.5,
+ "wall_min": 60,
+ "usd": 0.0,
+ "usd_kind": "measured",
+ "month_pct": 0.0,
+ "month_pct_kind": "measured",
+ "weekly_pct": 0.0,
+ "summary": "0.00 $ (measured) \u00b7 0% of the monthly Claude Max 5x (measured: 0% of a week) \u00b7 11.3M tokens"
+}

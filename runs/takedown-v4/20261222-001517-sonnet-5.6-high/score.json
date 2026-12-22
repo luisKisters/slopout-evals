@@ -1,0 +1,101 @@
+{
+ "contestant": "sonnet-5.6-high",
+ "run": "20261222-001517-sonnet-5.6-high",
+ "working": true,
+ "hard": {
+  "builds": true,
+  "loads": true,
+  "noConsoleErrors": true,
+  "rendersImage": true,
+  "fps30": true,
+  "forward": true,
+  "reverse": true,
+  "leftRight": true,
+  "noAutoSteer": true,
+  "boostNoFlicker": true,
+  "shiftDrift": true,
+  "rivalSpawn": true
+ },
+ "check_status": {
+  "loads": "pass",
+  "noConsoleErrors": "pass",
+  "rendersImage": "pass",
+  "gasMovesForward": "pass",
+  "steerLeftRight": "pass",
+  "reverse": "pass",
+  "fps30": "unknown",
+  "noAutoSteer": "unknown",
+  "boostNoFlicker": "pass",
+  "shiftDrift": "pass",
+  "rivalSpawn": "unknown"
+ },
+ "parts": {
+  "feel": 7.5,
+  "takedown": 8.0,
+  "looks": 7.5,
+  "hud": 8.0,
+  "trailer": 9.0
+ },
+ "raw": 7.88,
+ "score": 7.9,
+ "judges": [
+  "opus-5.5-xhigh",
+  "sonnet-5.5-xhigh"
+ ],
+ "votes": {
+  "opus-5.5-xhigh": {
+   "feel": 7,
+   "takedown": 8,
+   "looks": 7,
+   "hud": 8,
+   "trailer": 9,
+   "controls": {
+    "forward": true,
+    "reverse": true,
+    "left": true,
+    "right": true
+   },
+   "rival_visible": true,
+   "curves_visible": true,
+   "only_two_cars": true,
+   "good": [
+    "Strong sense of speed: boost adds radial blur and speed lines, and speed climbs past 300 km/h",
+    "Varied track with a night city, a tunnel, a suspension bridge and mountains, plus sweeping bends with smoke and skid marks while drifting",
+    "Punchy TAKEDOWN! cards that name the wrecked rival, and a complete Burnout-style HUD with near-miss and drift-distance popups"
+   ],
+   "bad": [
+    "The player crashes fairly often in normal driving, sometimes right after a takedown",
+    "City buildings are flat boxes with repeated window textures that look generic up close",
+    "With only gas held, the car slides along the barrier through the bend, and steering response is hard to read from the frames"
+   ],
+   "one_line": "A fast, colourful Burnout knockoff with real takedowns, drifts and a varied track, though you crash a bit too often and the city looks like cardboard."
+  },
+  "sonnet-5.5-xhigh": {
+   "feel": 8,
+   "takedown": 8,
+   "looks": 8,
+   "hud": 8,
+   "trailer": 9,
+   "controls": {
+    "forward": true,
+    "reverse": true,
+    "left": true,
+    "right": true
+   },
+   "rival_visible": true,
+   "curves_visible": true,
+   "only_two_cars": true,
+   "good": [
+    "Strong speed sense: boost motion blur, speed lines, tall lit city buildings, and a tunnel, bridge and cliffs in varied scenery",
+    "Punchy TAKEDOWN! card with slow-mo and boost reward, plus clear drift smoke, drift-distance text and skid marks",
+    "Burnout-style HUD showing position, lap, takedowns, boost bar and a big speed readout, and it reacts to boost"
+   ],
+   "bad": [
+    "The player crashes often at 250+ km/h. In the W-only test the car runs along walls, and several CRASHED cards show up in free play",
+    "Low-poly boxy buildings and flat props look a bit generic, and the car models are simple",
+    "Walls and bends can feel hard to read at high speed, and the player often drops to 7th or 8th"
+   ],
+   "one_line": "It looks and sounds like a proper Burnout-style arcade racer, with big speed, flashy takedowns and a good HUD, but it's a bit crashy at top speed and the low-poly world is basic."
+  }
+ }
+}
