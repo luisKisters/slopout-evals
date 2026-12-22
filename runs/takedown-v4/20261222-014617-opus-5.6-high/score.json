@@ -1,0 +1,101 @@
+{
+ "contestant": "opus-5.6-high",
+ "run": "20261222-014617-opus-5.6-high",
+ "working": true,
+ "hard": {
+  "builds": true,
+  "loads": true,
+  "noConsoleErrors": true,
+  "rendersImage": true,
+  "fps30": true,
+  "forward": true,
+  "reverse": true,
+  "leftRight": true,
+  "noAutoSteer": true,
+  "boostNoFlicker": true,
+  "shiftDrift": true,
+  "rivalSpawn": true
+ },
+ "check_status": {
+  "loads": "pass",
+  "noConsoleErrors": "pass",
+  "rendersImage": "pass",
+  "gasMovesForward": "pass",
+  "steerLeftRight": "pass",
+  "reverse": "pass",
+  "fps30": "unknown",
+  "noAutoSteer": "unknown",
+  "boostNoFlicker": "pass",
+  "shiftDrift": "pass",
+  "rivalSpawn": "pass"
+ },
+ "parts": {
+  "feel": 8.0,
+  "takedown": 8.5,
+  "looks": 8.0,
+  "hud": 9.0,
+  "trailer": 9.0
+ },
+ "raw": 8.35,
+ "score": 8.3,
+ "judges": [
+  "opus-5.5-xhigh",
+  "sonnet-5.5-xhigh"
+ ],
+ "votes": {
+  "opus-5.5-xhigh": {
+   "feel": 8,
+   "takedown": 8,
+   "looks": 8,
+   "hud": 9,
+   "trailer": 9,
+   "controls": {
+    "forward": true,
+    "reverse": true,
+    "left": true,
+    "right": true
+   },
+   "rival_visible": true,
+   "curves_visible": true,
+   "only_two_cars": true,
+   "good": [
+    "Strong sense of speed: 300+ km/h, motion blur, boost flames and a varied track with a neon city, a tunnel, a forest and a seaside cliff",
+    "Takedowns are punchy: a big angled TAKEDOWN! banner with the wrecked rival's name, flying debris and slow motion",
+    "The HUD is very close to Burnout: position, lap and timer, takedowns, a boost bar that turns blue when boosting, a minimap and drift and near-miss callouts"
+   ],
+   "bad": [
+    "Crashes come often in scripted play, with several CRASHED screens in under a minute",
+    "Some takedown frames are cluttered: debris fills the screen and blocks the view",
+    "The cliff walls and tunnel use flat, untextured polygons that look plain next to the city section"
+   ],
+   "one_line": "It looks and feels like a real mini Burnout, with fast neon city streets, smoky drifts and loud takedown cards, but you'll wall-crash more often than a beginner would like."
+  },
+  "sonnet-5.5-xhigh": {
+   "feel": 8,
+   "takedown": 9,
+   "looks": 8,
+   "hud": 9,
+   "trailer": 9,
+   "controls": {
+    "forward": true,
+    "reverse": true,
+    "left": true,
+    "right": true
+   },
+   "rival_visible": true,
+   "curves_visible": true,
+   "only_two_cars": true,
+   "good": [
+    "Strong sense of speed: boost flames, motion blur, and 300+ km/h through varied city, forest, tunnel and coast stretches",
+    "Punchy takedown card with slow-mo, wreck debris and a 'wrecked' subtitle",
+    "Burnout-style HUD: big speed number, boost bar that changes colour, position, lap, takedown count and a minimap"
+   ],
+   "bad": [
+    "Crashes happen often in the scripted play, and a crash drops speed to 0",
+    "Low-poly cliff and tree geometry looks a bit flat and generic next to the polished city",
+    "In W-only driving the car scrapes walls at the bends, so the road is fairly tight for a hands-off driver"
+   ],
+   "one_line": "It looks and sounds like a Burnout-lite arcade racer, with a neon city, tunnel and coast, flashy takedowns and drifts, and a fast, readable HUD."
+  }
+ }
+}
